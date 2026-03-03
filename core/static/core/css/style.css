@@ -1,0 +1,247 @@
+:root {
+    --dark: #0f0f0f;
+    --dark-alt: #1a1a1a;
+    --light: #ffffff;
+    --light-alt: #f4f4f4;
+    --gold: #d4af37;
+    --text-dark: #222222;
+    --text-light: #f5f5f5;
+}
+
+
+
+
+/* global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* body styling*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #e5e5e5;
+    background-color: #0f0f0f;
+    padding-top: 80px;
+}
+
+/* container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px;
+}
+
+/* sections */
+section {
+    padding: 100px 0;
+}
+
+/* headings */
+h1, h2, h3 {
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15pxJ;
+}
+
+
+/* navigation */
+nav {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(15, 15, 15, 0.85); /* 1px solid #eee */
+    position: fixed;
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: #eee;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+}
+
+
+/* hero section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: var(--dark);
+    color: var(--text-light);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--light);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+
+/* buttons */
+a.button, .hero a, .cta a {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--gold);
+    color: #000;
+    text-decoration: none;
+    border-radius: 0;
+    margin-top: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+a.button:hover {
+    background-color: #444;
+}
+
+.hero a:hover, .cta a:hover {
+    background-color: #cccccc;
+}
+
+
+/* cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    background: #fff;
+}
+
+
+/* gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: calc(33.333% - 14px);
+    height: 250px;
+    border-radius: 6px;
+    object-fit: cover;
+    /* display: block; */
+    background-color: #222;
+}
+
+/* footer */
+footer {
+    background: var(--dark);
+    color: var(--text-light);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer a {
+    color: #ccc;
+}
+
+.reviews {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.review {
+    flex: 1;
+    min-width: 250px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-left: 4px solid #d4af37;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+#about, #gallery, #reviews, #services {
+    background-color: var(--light-alt);
+    color: var(--text-dark);
+}
+
+#reviews, #services {
+    background-color: #f8f8f8;
+    border-top: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+}
+
+#services h2, #services p, #reviews h2 {
+    color: var(--text-dark);
+}
+
+#reviews p {
+    color: var(--text-light);
+}
+
+#contact a {
+    color: var(--gold);
+    font-weight: 500;
+    position: relative;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+#contact a:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 1px;
+    background-color: var(--gold);
+    transition: width 0.3s ease;
+}
+
+#contact a:hover::after {
+    width: 100%;
+}
+
+/* #contact .contact-btn {
+    display: inline-block;
+    background-color: var(--gold);
+    color: #000;
+    padding: 12px 25px;
+    margin-top: 10px;
+    font-weight: bold;
+} */
+
+#contact p {
+    margin-bottom: 12px;
+}

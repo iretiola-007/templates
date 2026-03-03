@@ -1,0 +1,165 @@
+{% extends "core/base.html" %}
+
+{% block title %}Event Planning Services in Lagos | [Brand Name]{% endblock %}
+
+{% block content %}
+    <header>
+        <nav class="nav" aria-label="Main Navigation">
+            <div class="container">
+                <div class="logo">[Brand Logo]</div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#reviews">Reviews</a>
+                    <a href="#cta">Book Now</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h1>Professional Event Planning Services in Lagos</h1>
+            <p class="subtitle">We design, plan, and manage exceptional events with 
+                creativity, precision, and attention to detail.
+            </p>
+            <p>From weddings to corporate events, we help you create 
+                memorable experiences that leave lasting impressions.
+            </p>
+            <a href="#contact">Book a Consultation</a>
+        </div>
+    </header>
+
+    <section class="content" id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>We are a professional event planning team dedicated to turning 
+                ideas into beautifully executed events.
+            <p>
+
+            <q>Our goal is to handle the details so you can enjoy your 
+                special moment.
+            </q>
+            <p>With experience in coordinating weddings, corporate functions, 
+                birthdays and private celebrations, we focus on delivering 
+                stress-free planning and flawless execution.
+            </p>
+        </div>
+    </section>
+
+    <section class="content" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Wedding Planning</h3>
+                    <p>Complete wedding coordination, including venue setup, 
+                        vendor management, and event styling.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Corporate Events</h3>
+                    <p>Professional organization of conferences, seminars, and 
+                        business gatherings.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Birthday & Private Parties</h3>
+                    <p>Creative planning for personal celebrations of all sizes.</p>
+                </div>
+                <div class="card">
+                    <h3>Event Decoration</h3>
+                    <p>Elegant and customized decoration services tailored to your theme.</p>
+                </div>
+                <div class="card">
+                    <h3>Full Event Coordination</h3>
+                    <p>End-to-end event planning from concept to completion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content gallery" id="gallery">
+        <div class="container">
+            <h2>Our Work</h2>
+            <p>Explore some of the memorable events we have successfully 
+                planned and executed.
+            </p>
+            <div class="gallery"> <!-- optimize this for grid layout -->
+                <img src="images/wedding-hall-lagos.jpg" alt="Wedding hall decoration in Lagos"/>
+                <img src="images/business-conference.jpg" alt="business meeting set up"/>
+                <img src="images/birthday-photoshoot.jpg" alt="Birthday photoshoot background setting"/>
+                <img src="images/family-event.jpg" alt="Family celebration decorations"/>
+                <img src="coordinator.jpg" alt="Picture of event manager coordinating"/> <!-- more images can be added later -->
+            </div>
+        </div>
+    </section>
+
+    <section class="content" id="reviews">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="reviews"> <!-- reviews in grid display and would also scrool to right like marquee -->
+                <div class="review">
+                    <blockquote>
+                        <p>They made our wedding absolutely perfect. 
+                            Highly professional and organized.
+                        </p>
+                        <cite> - Client Name</cite>
+                    </blockquote>
+                </div>
+                <div class="review">
+                    <blockquote>
+                        <p>Our corporate event was handled smoothly from 
+                            start to finish.
+                        </p>
+                        <cite> - Client Name</cite>
+                    </blockquote>
+                </div>
+                <div class="review">
+                    <h4>[Name]</h4>
+                    <p>/Quotes/</p> <!-- optional -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content cta btn-primary" id="cta">
+        <div class="container">
+            <h2>Ready to Plan Your Event?</h2>
+            <p>Let us help you create a remarkable experience tailored to your vision.</p>
+            <a href="#contact">Book Now</a> <!-- to be styled as a button -->
+            <a href="https://wa.me/+234-xxx-xxx-xxxx">WhatsApp<!-- WhatsApp logo will replace this comment --></a>
+        </div>
+    </section>
+
+    <section class="content" id="contact">
+        <div class="container">
+            <h2>Get In Touch For Professional Event Planning</h2>
+            <p>Have a question or ready to start planning? Send us a 
+                message and we'll respond as soon as possible.
+            </p>
+            <form></form> <!-- I'll build the form later on -->
+            <div class="links">
+                <h4>Phone number: +234-xxx-xxx-xxxx</h4>
+                <p>Email: <a href="mailto:info@brandname.com">info@brandname.com</a></p>
+                <p>Instagram: <a href="https://www.instagram.com/username/">Follow us</a></p>
+                <p>WhatsApp: <a href="https://wa.me/+234-xxx-xxx-xxxx/">Chat with us</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="copyright">
+        <!-- some other info -->
+        <h3>[Business Name]</h3>
+        <p>
+            Professional event planning and coordination services in Lagos, Nigeria.</p>
+        <p>We specialize in weddings, corporate events, private celebrations and 
+            full event management tailored to your vision.
+        </p>
+        <p>
+            Serving clients across Lagos and surrounding areas.
+        </p>
+        <address>123 Location Avenue, Somewhere, Lagos, Nigeria.</address>
+        <p>&copy; 2026 [Brand Name]. All Rights Reserved.</p>
+    </footer>
+{% endblock %}
